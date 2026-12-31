@@ -1,13 +1,14 @@
 # Pathway-Informed Graph Neural Network for Alzheimer's Disease Classification
 
 A graph neural network that classifies Alzheimer's disease from gene expression and DNA methylation. Genes are nodes, STRING protein–protein interactions are edges, and genes are pooled into pathways.
-
+![Model](Model.png)
 
 ## Installation
 
     git clone https://github.com/emanalhamdi90/Pathway-Informed-Graph-Neural-Network-for-Alzheimer-s-Disease-Classification-.git
     cd Pathway-Informed-Graph-Neural-Network-for-Alzheimer-s-Disease-Classification-
     pip install -r requirements.txt
+
 
 ## Data
 
